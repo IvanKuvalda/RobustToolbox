@@ -1429,7 +1429,7 @@ namespace Robust.Shared
         /// and your device needs to actually support it (although it almost certainly does).
         /// </remarks>
         public static readonly CVarDef<bool> AudioHrtf =
-            CVarDef.Create("audio.hrtf", true, CVar.CLIENTONLY | CVar.ARCHIVE);
+            CVarDef.Create("audio.hrtf", false, CVar.CLIENTONLY | CVar.ARCHIVE);
 
         /// <summary>
         /// Audio device to try to output audio to by default.
